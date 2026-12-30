@@ -1,5 +1,5 @@
 context:
-  version: "16.2.4"
+  version: "16.2.6"
 
 package:
   name: textlint
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/textlint/-/textlint-${{ version }}.tgz
-  sha256: 033c33ffa631fa1fb0402568afae41e16fd7e35981d994a1edfedf24c63eb6c0
+  sha256: 504c028623f52ff8298b73af335728b4020825d2923ec3e8857f6ba8867b61b8
 
 build:
   number: 0
